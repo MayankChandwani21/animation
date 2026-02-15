@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        @keyframes examples {
+            0%{
+                background-color: red;
+            }
+            25%{
+                background-color: orange;
+            }
+            50%{
+                background-color: yellow;
+            }
+            75%{
+                background-color: blue;
+            }
+            100%{
+                background-color: green;
+            }
+        }
+        div{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            animation-name: examples;
+            animation-duration: 4s;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        hello
+    </div>
+</body>
+</html>
